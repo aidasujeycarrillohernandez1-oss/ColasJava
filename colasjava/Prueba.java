@@ -11,7 +11,7 @@ package colasjava;
 public class Prueba {
 
     /**
-     * Punto de entrada para ejecutar las pruebas de la cola.
+     * Para ejecutar las pruebas de la cola.
      *
      * @param args Argumentos de línea de comandos.
      */
